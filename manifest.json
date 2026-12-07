@@ -1,0 +1,71 @@
+{
+  "manifest_version": 3,
+  "name": "IntelliCite — AI Source Finder & Citer",
+  "version": "0.3.1",
+  "description": "Material You Google Docs sidebar: AI source finding with claim-aligned quotes, Crossref DOI verification, Semantic Scholar + Crossref search, Source Notebook retrieval, working BYOK support, and priority-based citation insertion (after highlight / at caret / end of document).",
+  "author": "Maksimilian, Yousf, Viraj, Malhar, Isha",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "clipboardRead",
+    "clipboardWrite",
+    "contextMenus",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://docs.google.com/*",
+    "https://api.crossref.org/*",
+    "https://api.semanticscholar.org/*",
+    "https://api.openalex.org/*",
+    "https://ais-dev-nbh4m7rn6iwv3snca7fwgz-485888490621.us-east1.run.app/*",
+    "https://api.openai.com/*",
+    "https://openrouter.ai/*",
+    "https://api.groq.com/*",
+    "https://api.deepseek.com/*",
+    "https://api.together.xyz/*",
+    "https://api.mistral.ai/*",
+    "https://api.cohere.ai/*",
+    "https://api.x.ai/*",
+    "https://generativelanguage.googleapis.com/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://docs.google.com/document/d/*",
+        "https://docs.google.com/document/u/*"
+      ],
+      "js": [
+        "lib/citation-formatter.js",
+        "content/sidebar.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "scripts": [
+      "background/service-worker.js"
+    ]
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "IntelliCite",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  },
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "intellicite@prv201-team.local",
+      "strict_min_version": "121.0"
+    }
+  }
+}

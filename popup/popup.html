@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IntelliCite</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>IntelliCite</h1>
+      <p class="subtitle">AI Source Finder &amp; Verifier</p>
+    </div>
+  </header>
+
+  <section class="body">
+    <p class="lede">
+      Captures highlighted claims inside Google Docs, verifies DOIs through Crossref, and inserts APA, MLA, or Chicago citations.
+    </p>
+
+    <div class="status">
+      <div class="row">
+        <span class="label">Sidebar</span>
+        <span class="value" id="sidebarStatus">checking…</span>
+      </div>
+      <div class="row">
+        <span class="label">AI Mode</span>
+        <span class="value" id="byokStatus">Default</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="openDocs" class="btn btn-primary">Open Google Docs</button>
+      <button id="byokSettings" class="btn">BYOK Settings</button>
+    </div>
+
+    <footer class="footer">
+      Track A — Build · PRV201 · Material You M3
+    </footer>
+  </section>
+  <script src="popup.js"></script>
+</body>
+</html>
