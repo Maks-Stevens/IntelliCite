@@ -1,7 +1,7 @@
 # IntelliCite — AI Source Finder &amp; Citer
 
 > **Track A — Build · PRV201 · M5 build (v0.3.1)**
-> Team: Maksimilian, Yousf, Viraj, Malhar, Isha
+> Team 029
 
 IntelliCite is a cross-browser WebExtension that injects a Material You
 sidebar into Google Docs. Highlight any claim in your document and the
